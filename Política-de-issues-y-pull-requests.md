@@ -1,0 +1,24 @@
+El grupo Eventbride se compromete a:
+* Crear una issue por cada **Documento**. El nombre de la misma será **"[DOC] nombre documento"**.
+* Crear una issue por cada **Petición de Cambio** que se quiera hacer en la aplicación. El nombre de la misma será **"[CHANGE] Título descriptivo"**.
+* Utilizar las plantillas proporcionadas para la creación de issues.
+* Crear una issue por cada **Tarea de Marketing** que se quiera hacer para promocionar la aplicación. El nombre de la misma será **"[MRKTN] Título descriptivo"**.
+* Utilizar las plantillas proporcionadas para la creación de issues.
+
+***
+
+* **Asociar cada issue a las pull requests** que integren cambios relacionados con ella.
+* **Asignar cada issue a los miembros encargados** de desarrollar el Documento, Petición de Cambio o Tarea de Marketing a los que hagan referencia.
+
+***
+
+* Asignar una prioridad **(P0, P1 o P2)** a cada issue mediante el project board del repositorio.
+* Asignar un estado **(Todo, In Progress, On Review, Done)** a cada issue mediante el project board del repositorio.
+
+***
+
+* Nombrar las pull requests que integren cambios en la rama **main** según la siguiente nomenclatura, en caso de ser un **Documento**: **Título del documento (DOC)**.
+* Nombrar las pull requests que integren cambios en la rama **main** según la siguiente nomenclatura, en caso de ser una **Petición de Cambio**: **Título de la Petición de Cambio (CHANGE)**.
+* Nombrar las pull requests que integren cambios en la rama **main** según la siguiente nomenclatura, en caso de ser una **Tarea de Marketing**: **Título de la Tarea de Marketing (MRKTN)**.
+
+Todos los mensajes, nombres y descripciones deberán estar escritos preferiblemente en **inglés**, pero el **castellano** también será aceptado.
